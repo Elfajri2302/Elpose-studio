@@ -1,0 +1,5 @@
+{
+  "name": "ELPOSE AI",
+  "description": "A high-end product photography studio that generates 6 distinct, professional poses from a single product image using Gemini 2.5 Flash Image. It ensures brand consistency while exploring various creative compositions and lighting styles.",
+  "requestFramePermissions": []
+}
